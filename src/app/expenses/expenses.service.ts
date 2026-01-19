@@ -34,7 +34,7 @@ export class ExpensesService {
     if (params.endDate) {
       const formattedEndDate = this.datePipe.transform(params.endDate, 'yyyy-MM-dd');
       if (formattedEndDate) {
-        httpParams = httpParams.set('endDate', formattedEndDate);
+        httpParams = httpParams.set('endDate', formattedEndDate);   
       }
     }
     

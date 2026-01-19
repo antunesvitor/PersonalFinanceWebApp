@@ -12,11 +12,13 @@ import { MatPaginatorModule } from '@angular/material/paginator';
 import { MatDatepickerModule } from '@angular/material/datepicker';
 import { MatNativeDateModule } from '@angular/material/core';
 import { ReactiveFormsModule } from '@angular/forms';
+import { MonthExpenseChart } from './month-expense-chart/month-expense-chart';
 
 @NgModule({
   declarations: [
     Expenses,
     AddToGroupDialog,
+    MonthExpenseChart,
   ],
   imports: [
     CommonModule,
